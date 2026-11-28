@@ -1,0 +1,37 @@
+[
+  {
+    "id": "acc_ana",
+    "name": "Ana Lima",
+    "email": "ana@harbor.dev",
+    "plan": "pro",
+    "status": "active"
+  },
+  {
+    "id": "acc_bruno",
+    "name": "Bruno Costa",
+    "email": "bruno@harbor.dev",
+    "plan": "team",
+    "status": "active"
+  },
+  {
+    "id": "acc_clara",
+    "name": "Clara Souza",
+    "email": "clara@harbor.dev",
+    "plan": "free",
+    "status": "active"
+  },
+  {
+    "id": "acc_diego",
+    "name": "Diego Martins",
+    "email": "diego@harbor.dev",
+    "plan": "pro",
+    "status": "past_due"
+  },
+  {
+    "id": "acc_elisa",
+    "name": "Elisa Rocha",
+    "email": "elisa@harbor.dev",
+    "plan": "team",
+    "status": "canceled"
+  }
+]
