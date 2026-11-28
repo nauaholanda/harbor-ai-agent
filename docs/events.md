@@ -73,7 +73,7 @@ Input: `{ "query": string }`
 ```json
 {
   "articles": [
-    { "slug": "cancelar-plano", "title": "How to cancel your plan", "excerpt": "Cancellation takes effect at the end of the billing cycle." }
+    { "slug": "cancel-plan", "title": "How to cancel your plan", "excerpt": "Cancellation takes effect at the end of the billing cycle." }
   ]
 }
 ```
