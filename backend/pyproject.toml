@@ -1,0 +1,14 @@
+[project]
+name = "harbor-api"
+version = "0.1.0"
+description = "API do agente de suporte do Harbor"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "langchain>=1.5.2",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "python-dotenv>=1.2.4",
+    "uvicorn[standard]>=0.55.0",
+]
