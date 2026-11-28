@@ -1,0 +1,14 @@
+[
+  {
+    "ticket_id": "tkt_16",
+    "account_id": "acc_diego",
+    "summary": "Payment could not be processed",
+    "status": "open"
+  },
+  {
+    "ticket_id": "tkt_17",
+    "account_id": "acc_ana",
+    "summary": "Question about the latest invoice",
+    "status": "closed"
+  }
+]
