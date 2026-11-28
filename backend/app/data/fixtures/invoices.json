@@ -1,0 +1,66 @@
+[
+  {
+    "id": "inv_1042",
+    "account_id": "acc_ana",
+    "amount_cents": 4900,
+    "currency": "BRL",
+    "status": "open",
+    "due_date": "2026-12-05"
+  },
+  {
+    "id": "inv_1041",
+    "account_id": "acc_ana",
+    "amount_cents": 4900,
+    "currency": "BRL",
+    "status": "paid",
+    "due_date": "2026-11-05"
+  },
+  {
+    "id": "inv_1038",
+    "account_id": "acc_ana",
+    "amount_cents": 1200,
+    "currency": "BRL",
+    "status": "void",
+    "due_date": "2026-10-05"
+  },
+  {
+    "id": "inv_1050",
+    "account_id": "acc_bruno",
+    "amount_cents": 19900,
+    "currency": "BRL",
+    "status": "open",
+    "due_date": "2026-12-10"
+  },
+  {
+    "id": "inv_1045",
+    "account_id": "acc_bruno",
+    "amount_cents": 19900,
+    "currency": "BRL",
+    "status": "paid",
+    "due_date": "2026-11-10"
+  },
+  {
+    "id": "inv_1049",
+    "account_id": "acc_diego",
+    "amount_cents": 4900,
+    "currency": "BRL",
+    "status": "open",
+    "due_date": "2026-11-15"
+  },
+  {
+    "id": "inv_1044",
+    "account_id": "acc_diego",
+    "amount_cents": 4900,
+    "currency": "BRL",
+    "status": "paid",
+    "due_date": "2026-10-15"
+  },
+  {
+    "id": "inv_1046",
+    "account_id": "acc_elisa",
+    "amount_cents": 19900,
+    "currency": "BRL",
+    "status": "void",
+    "due_date": "2026-11-12"
+  }
+]
