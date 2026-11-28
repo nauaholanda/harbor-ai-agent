@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "cancel-plan",
+    "title": "How to cancel your plan",
+    "excerpt": "Cancellation takes effect at the end of the billing cycle. You can manage your subscription from the billing section of your account."
+  },
+  {
+    "slug": "compare-plans",
+    "title": "Compare Free, Pro, and Team plans",
+    "excerpt": "Review the available Harbor plans and choose the option that best fits your usage and team size."
+  },
+  {
+    "slug": "view-invoices",
+    "title": "How to view your invoices",
+    "excerpt": "You can review your invoice history and check each invoice's amount, status, and due date from the billing section."
+  },
+  {
+    "slug": "overdue-payment",
+    "title": "What to do when a payment is overdue",
+    "excerpt": "If your account has a past-due payment, review the open invoice and make sure your payment details are up to date."
+  },
+  {
+    "slug": "update-payment-details",
+    "title": "How to update your payment details",
+    "excerpt": "Keep your billing information current to help prevent payment failures and interruptions to your subscription."
+  },
+  {
+    "slug": "change-plan",
+    "title": "How to change your subscription plan",
+    "excerpt": "Learn how to review your current plan and switch to another available Harbor plan."
+  },
+  {
+    "slug": "open-support-ticket",
+    "title": "How to contact Harbor support",
+    "excerpt": "You can open a support ticket from your account when you need help with billing, your subscription, or another issue."
+  }
+]
